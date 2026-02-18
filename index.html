@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seminar 5 - Supply and Demand Guide</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif; background:#D2B48C; color:#000; line-height:1.6; }
+.container { max-width:1000px; margin:0 auto; padding:20px; }
+.slide { background:#E8D7C3; border-radius:15px; padding:40px; box-shadow:0 8px 20px rgba(0,0,0,0.2); display:none; margin-bottom:20px; }
+.slide.active { display:block; animation:fadeIn 0.4s; }
+@keyframes fadeIn { from{opacity:0;transform:translateY(15px)} to{opacity:1;transform:translateY(0)} }
+h1 { font-size:1.9em; margin-bottom:18px; color:#2C1810; border-bottom:4px solid #8B4513; padding-bottom:10px; }
+h3 { font-size:1.15em; margin:16px 0 8px 0; color:#4A2511; }
+.question-box { background:#FFF8DC; border-left:5px solid #8B4513; padding:18px; margin:16px 0; border-radius:8px; font-size:1.05em; }
+.steps-box { background:#F5E6D3; border-left:5px solid #D2691E; padding:18px; margin:14px 0; border-radius:8px; }
+.steps-box h3 { margin-top:0; color:#D2691E; }
+.step { background:white; border-radius:8px; padding:12px 15px; margin:10px 0; border-left:4px solid #CD853F; font-size:1em; }
+.step-number { display:inline-block; background:#8B4513; color:white; border-radius:50%; width:28px; height:28px; text-align:center; line-height:28px; font-weight:bold; margin-right:10px; font-size:0.9em; }
+.answer-toggle { background:#8B4513; color:white; border:none; padding:11px 22px; font-size:1em; border-radius:8px; cursor:pointer; margin:10px 0; width:100%; text-align:left; display:block; }
+.answer-toggle:hover { background:#A0522D; }
+.answer-content { display:none; background:#D4EDDA; border:2px solid #28A745; padding:16px; margin:5px 0 14px 0; border-radius:8px; color:#155724; font-size:1em; line-height:1.7; }
+.answer-content.open { display:block; }
+.highlight { background:#FFD700; padding:2px 5px; border-radius:3px; font-weight:bold; }
+.simple-box { background:#FFFACD; padding:14px; margin:12px 0; border-radius:8px; border-left:4px solid #8B4513; font-size:0.98em; }
+.diagram-box { background:white; border:3px solid #CD853F; border-radius:10px; padding:20px; margin:16px 0; text-align:center; overflow-x:auto; }
+.warning-box { background:#FFE4B5; border:2px solid #CD853F; border-radius:8px; padding:14px; margin:12px 0; font-size:0.98em; }
+.q-label { display:inline-block; background:#8B4513; color:white; padding:3px 12px; border-radius:20px; font-weight:bold; font-size:0.95em; margin-bottom:8px; }
+table { width:100%; border-collapse:collapse; margin:18px 0; }
+table th { background:#CD853F; color:white; padding:10px; border:2px solid #8B4513; }
+table td { background:#FFF8DC; padding:9px; border:2px solid #8B4513; }
+.navigation { display:flex; justify-content:space-between; align-items:center; padding:15px 20px; background:#C4A882; border-radius:10px; margin-top:10px; }
+.nav-btn { background:#8B4513; color:white; border:none; padding:13px 30px; font-size:1.1em; border-radius:8px; cursor:pointer; font-weight:bold; }
+.nav-btn:hover:not([disabled]) { background:#A0522D; }
+.nav-btn[disabled] { background:#A9A9A9; cursor:not-allowed; }
+.progress { font-size:1.2em; color:#2C1810; font-weight:bold; }
+.phase-rise { background:#FFE8E8; border-left:5px solid #c0392b; padding:14px; margin:10px 0; border-radius:8px; }
+.phase-fall { background:#E8F5E9; border-left:5px solid #27ae60; padding:14px; margin:10px 0; border-radius:8px; }
+.phase-title { font-weight:bold; font-size:1.05em; margin-bottom:8px; }
+.phase-text { font-size:0.97em; margin-bottom:10px; }
+.diagrams-row { display:flex; gap:20px; justify-content:center; flex-wrap:wrap; margin-top:10px; }
+.diagrams-row > div { flex:1; min-width:200px; text-align:center; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- SLIDE 1 -->
+
+<div id="s1" class="slide active">
+<h1>📉 Section 1 – Factors Affecting DEMAND</h1>
+<div class="simple-box">
+    <strong>🔑 Key Rule Before You Start:</strong><br>
+    There are TWO types of change on a demand diagram:<br>
+    • <span class="highlight">Movement ALONG the curve</span> = price changes (stay on same curve)<br>
+    • <span class="highlight">SHIFT of the whole curve</span> = anything else (income, taste, substitutes)
+</div>
+<div class="diagram-box">
+    <svg width="420" height="280" viewBox="0 0 420 280">
+        <line x1="50" y1="20" x2="50" y2="250" stroke="#333" stroke-width="2"/>
+        <line x1="50" y1="250" x2="400" y2="250" stroke="#333" stroke-width="2"/>
+        <text x="15" y="140" font-size="13" fill="#333" transform="rotate(-90,15,140)">Price</text>
+        <text x="360" y="268" font-size="13" fill="#333">Quantity</text>
+        <line x1="50" y1="90" x2="390" y2="90" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <line x1="50" y1="170" x2="390" y2="170" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="30" y="94" font-size="12" fill="#555">P2</text>
+        <text x="30" y="174" font-size="12" fill="#555">P1</text>
+        <line x1="140" y1="250" x2="140" y2="20" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <line x1="230" y1="250" x2="230" y2="20" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <line x1="320" y1="250" x2="320" y2="20" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="133" y="265" font-size="12" fill="#555">Q1</text>
+        <text x="223" y="265" font-size="12" fill="#555">Q2</text>
+        <text x="313" y="265" font-size="12" fill="#555">Q3</text>
+        <line x1="100" y1="60" x2="175" y2="250" stroke="#1a5276" stroke-width="2.5"/>
+        <text x="108" y="55" font-size="13" fill="#1a5276" font-weight="bold">D1</text>
+        <line x1="190" y1="60" x2="265" y2="250" stroke="#1a5276" stroke-width="2.5"/>
+        <text x="198" y="55" font-size="13" fill="#1a5276" font-weight="bold">D2</text>
+        <line x1="280" y1="60" x2="355" y2="250" stroke="#1a5276" stroke-width="2.5"/>
+        <text x="288" y="55" font-size="13" fill="#1a5276" font-weight="bold">D3</text>
+        <circle cx="112" cy="90" r="5" fill="#c0392b"/>
+        <text x="97" y="83" font-size="12" fill="#c0392b" font-weight="bold">D</text>
+        <circle cx="202" cy="90" r="5" fill="#c0392b"/>
+        <text x="205" y="83" font-size="12" fill="#c0392b" font-weight="bold">E</text>
+        <circle cx="292" cy="90" r="5" fill="#c0392b"/>
+        <text x="295" y="83" font-size="12" fill="#c0392b" font-weight="bold">F</text>
+        <circle cx="143" cy="170" r="5" fill="#c0392b"/>
+        <text x="128" y="182" font-size="12" fill="#c0392b" font-weight="bold">A</text>
+        <circle cx="233" cy="170" r="5" fill="#c0392b"/>
+        <text x="236" y="182" font-size="12" fill="#c0392b" font-weight="bold">B</text>
+        <circle cx="323" cy="170" r="5" fill="#c0392b"/>
+        <text x="326" y="182" font-size="12" fill="#c0392b" font-weight="bold">C</text>
+    </svg>
+    <p style="font-size:0.9em; color:#555; margin-top:5px;">UK Beef Market – Demand Diagram</p>
+</div>
+<div class="question-box"><span class="q-label">Question 1</span><br>Starting at Point E, the price falls from P2 to P1. Which new point do we move to?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> What is changing? → The PRICE is changing</div>
+    <div class="step"><span class="step-number">2</span> Price change = movement ALONG the curve. The curve does NOT shift.</div>
+    <div class="step"><span class="step-number">3</span> Stay on D2. Price falls from P2 to P1. Find where D2 meets P1 → Point B!</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q1</button>
+<div class="answer-content">
+    <strong>Answer: Point B.</strong><br><br>
+    A price change does not shift the demand curve. We move along D2. At price P1 on D2, the point is B.
+</div>
+
+<div class="question-box"><span class="q-label">Question 2</span><br>Government campaign says eating beef reduces cancer risk. Market was at Point B on D2. What effect?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> What is changing? → Consumer TASTES/PREFERENCES (not price)</div>
+    <div class="step"><span class="step-number">2</span> Non-price change = the whole curve SHIFTS</div>
+    <div class="step"><span class="step-number">3</span> People want MORE beef → demand increases → curve shifts RIGHT → D2 to D3 → B to C</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q2</button>
+<div class="answer-content">
+    <strong>Answer: Curve shifts right D2 → D3. Market moves from B to C.</strong><br><br>
+    The campaign changes tastes – people now want more beef. Not a price change, so the whole curve shifts right. At price P1, the new point is C on D3.
+</div>
+
+<div class="question-box"><span class="q-label">Question 3</span><br>Swine flu causes mass slaughter of UK pigs. Demand is at D2. What happens to demand for beef?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> What is the link between pigs and beef? → Pork is a SUBSTITUTE for beef</div>
+    <div class="step"><span class="step-number">2</span> Fewer pigs → less pork → pork price RISES</div>
+    <div class="step"><span class="step-number">3</span> Pork more expensive → people switch to beef → demand for beef shifts RIGHT → D2 to D3</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q3</button>
+<div class="answer-content">
+    <strong>Answer: Demand curve for beef shifts right D2 → D3.</strong><br><br>
+    Swine flu reduces pork supply → pork price rises. Pork is a <strong>substitute</strong> for beef, so consumers switch to beef. Demand for beef increases → curve shifts right to D3.<br><br>
+    <strong>Substitute goods</strong> = products that can replace each other (e.g. pork &amp; beef).
+</div>
+
+<div class="question-box"><span class="q-label">Question 4</span><br>Government raises income tax. Market was at Point B. What happens to demand for beef?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> What is changing? → Consumer INCOME (less money after tax)</div>
+    <div class="step"><span class="step-number">2</span> Income change = non-price change = curve SHIFTS</div>
+    <div class="step"><span class="step-number">3</span> Normal good (fillet steak) → less income → less demand → LEFT → B to A</div>
+    <div class="step"><span class="step-number">4</span> Inferior good (cheap mince) → less income → MORE demand → RIGHT → B to C</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q4</button>
+<div class="answer-content">
+    <strong>It depends on whether beef is a normal or inferior good!</strong><br><br>
+    • <strong>Normal good</strong> (fillet steak): Less income → less demand → curve shifts LEFT D2→D1 → B to <strong>A</strong>.<br>
+    • <strong>Inferior good</strong> (cheap mince): Less income → more demand → curve shifts RIGHT D2→D3 → B to <strong>C</strong>.<br><br>
+    <em>Normal good</em> = demand rises with income. <em>Inferior good</em> = demand falls when income rises.
+</div>
+</div>
+
+<!-- SLIDE 2 -->
+
+<div id="s2" class="slide">
+<h1>📈 Section 2 – Factors Affecting SUPPLY</h1>
+<div class="simple-box">
+    <strong>🔑 Key Rule Before You Start:</strong><br>
+    Same logic as demand but for the SUPPLY side:<br>
+    • <span class="highlight">Movement ALONG the curve</span> = price of the good changes<br>
+    • <span class="highlight">SHIFT of the whole curve</span> = costs, taxes, technology, weather, etc.
+</div>
+<div class="diagram-box">
+    <svg width="420" height="280" viewBox="0 0 420 280">
+        <line x1="50" y1="20" x2="50" y2="250" stroke="#333" stroke-width="2"/>
+        <line x1="50" y1="250" x2="400" y2="250" stroke="#333" stroke-width="2"/>
+        <text x="15" y="140" font-size="13" fill="#333" transform="rotate(-90,15,140)">Price</text>
+        <text x="360" y="268" font-size="13" fill="#333">Quantity</text>
+        <line x1="50" y1="90" x2="390" y2="90" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <line x1="50" y1="170" x2="390" y2="170" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="30" y="94" font-size="12" fill="#555">P2</text>
+        <text x="30" y="174" font-size="12" fill="#555">P1</text>
+        <line x1="140" y1="250" x2="140" y2="20" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <line x1="230" y1="250" x2="230" y2="20" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <line x1="320" y1="250" x2="320" y2="20" stroke="#999" stroke-width="1" stroke-dasharray="5,4"/>
+        <text x="133" y="265" font-size="12" fill="#555">Q1</text>
+        <text x="223" y="265" font-size="12" fill="#555">Q2</text>
+        <text x="313" y="265" font-size="12" fill="#555">Q3</text>
+        <line x1="95" y1="250" x2="205" y2="20" stroke="#1a5276" stroke-width="2.5"/>
+        <text x="200" y="18" font-size="13" fill="#1a5276" font-weight="bold">S1</text>
+        <line x1="185" y1="250" x2="295" y2="20" stroke="#1a5276" stroke-width="2.5"/>
+        <text x="290" y="18" font-size="13" fill="#1a5276" font-weight="bold">S2</text>
+        <line x1="275" y1="250" x2="385" y2="20" stroke="#1a5276" stroke-width="2.5"/>
+        <text x="375" y="18" font-size="13" fill="#1a5276" font-weight="bold">S3</text>
+        <circle cx="172" cy="90" r="5" fill="#c0392b"/>
+        <text x="155" y="83" font-size="12" fill="#c0392b" font-weight="bold">D</text>
+        <circle cx="262" cy="90" r="5" fill="#c0392b"/>
+        <text x="265" y="83" font-size="12" fill="#c0392b" font-weight="bold">E</text>
+        <circle cx="352" cy="90" r="5" fill="#c0392b"/>
+        <text x="355" y="83" font-size="12" fill="#c0392b" font-weight="bold">F</text>
+        <circle cx="133" cy="170" r="5" fill="#c0392b"/>
+        <text x="117" y="183" font-size="12" fill="#c0392b" font-weight="bold">A</text>
+        <circle cx="223" cy="170" r="5" fill="#c0392b"/>
+        <text x="226" y="183" font-size="12" fill="#c0392b" font-weight="bold">B</text>
+        <circle cx="313" cy="170" r="5" fill="#c0392b"/>
+        <text x="316" y="183" font-size="12" fill="#c0392b" font-weight="bold">C</text>
+    </svg>
+    <p style="font-size:0.9em; color:#555; margin-top:5px;">UK Beef Market – Supply Diagram</p>
+</div>
+
+<div class="question-box"><span class="q-label">Question 1</span><br>Which movement illustrates an INCREASE in supply?<br>(a) B to A &nbsp;&nbsp; (b) B to C &nbsp;&nbsp; (c) B to D &nbsp;&nbsp; (d) B to E</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> Increase in supply = suppliers provide MORE at every price</div>
+    <div class="step"><span class="step-number">2</span> More supply = supply curve shifts RIGHT</div>
+    <div class="step"><span class="step-number">3</span> B is on S2. Moving RIGHT at price P1 → C on S3</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q1</button>
+<div class="answer-content">
+    <strong>Answer: (b) B to C.</strong><br><br>
+    Supply shifts RIGHT (S2→S3). At same price P1, more beef is supplied → we move from B to C.
+</div>
+
+<div class="question-box"><span class="q-label">Question 2</span><br>Supply is at S2, market at Point E. Government imposes a £100 tax on every animal sold for beef. What happens?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> Tax = extra cost for farmers → costs of production rise</div>
+    <div class="step"><span class="step-number">2</span> Higher costs → farmers produce LESS at every price → supply DECREASES</div>
+    <div class="step"><span class="step-number">3</span> Decrease in supply = curve shifts LEFT (S2→S1) → at price P2, E moves to D</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q2</button>
+<div class="answer-content">
+    <strong>Answer: Supply shifts left S2→S1. Market moves from E to D.</strong><br><br>
+    The £100 tax raises production costs. Farmers supply LESS beef at every price → curve shifts left. At price P2, market moves from E to D.
+</div>
+
+<div class="question-box"><span class="q-label">Question 3</span><br>Give THREE examples of changes that reduce beef supply (shift left). Would a fall in beef price also shift the supply curve?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> Think: what makes it HARDER or MORE EXPENSIVE to produce beef?</div>
+    <div class="step"><span class="step-number">2</span> Any increase in costs = supply shifts LEFT</div>
+    <div class="step"><span class="step-number">3</span> Price change: is it a SHIFT or a MOVEMENT?</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q3</button>
+<div class="answer-content">
+    <strong>Three examples that shift supply LEFT:</strong><br>
+    1. <strong>Higher production costs</strong> – e.g. animal feed gets more expensive<br>
+    2. <strong>Bad weather</strong> – e.g. drought destroys grazing land<br>
+    3. <strong>Better prices elsewhere</strong> – e.g. lamb prices rise, farmers switch to sheep<br><br>
+    <strong>Would a fall in beef price shift the curve? NO!</strong><br>
+    A price change is a MOVEMENT along the curve, not a shift. The curve stays where it is.
+</div>
+
+<div class="question-box"><span class="q-label">Question 4</span><br>Supply is at S2. The National Beef Association runs a highly successful advertising campaign. What effect on supply?</div>
+<div class="steps-box">
+    <h3>🪜 How to Answer This:</h3>
+    <div class="step"><span class="step-number">1</span> Who does advertising affect? → CONSUMERS (buyers), not producers</div>
+    <div class="step"><span class="step-number">2</span> Advertising affects what people WANT to buy → it affects DEMAND</div>
+    <div class="step"><span class="step-number">3</span> Supply = what producers are willing to sell. Advertising doesn't change this!</div>
+</div>
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Sample Answer – Q4</button>
+<div class="answer-content">
+    <strong>Answer: Supply stays the same (unchanged).</strong><br><br>
+    Advertising affects DEMAND, not supply. It may shift the demand curve right, but it does NOT change what farmers supply. The supply curve stays at S2.<br><br>
+    <strong>Common trick question</strong> – always ask: does this affect BUYERS or SELLERS?
+</div>
+</div>
+
+<!-- SLIDE 3 -->
+
+<div id="s3" class="slide">
+<h1>🌍 Section 3 – Real World Data: Ukraine War &amp; Prices</h1>
+
+<div class="simple-box">
+    <strong>📊 The Task:</strong> Three commodity prices spiked after February 2022. For each one, use supply &amp; demand to explain the <strong>rise</strong> AND the <strong>fall</strong>.
+</div>
+<div class="warning-box">
+    <strong>⚠️ Think first:</strong> What major event happened in February 2022? How would it affect Europe's energy and food?
+</div>
+
+<!-- ===== NATURAL GAS ===== -->
+
+<div class="question-box">
+    <span class="q-label">Natural Gas, Europe ($/mmbtu)</span><br>
+    Price rose from ~$10 to a peak of ~$70 in mid-2022, then fell back to ~$10–15. Explain the rise AND the fall.
+</div>
+
+<div class="diagram-box">
+    <h3 style="color:#8B4513; margin-bottom:10px;">📊 Natural Gas, Europe ($/mmbtu) – 2021 to 2026</h3>
+    <svg width="100%" height="220" viewBox="0 0 700 220" preserveAspectRatio="xMidYMid meet">
+        <line x1="60" y1="10" x2="60" y2="180" stroke="#333" stroke-width="2"/>
+        <line x1="60" y1="180" x2="690" y2="180" stroke="#333" stroke-width="2"/>
+        <line x1="60" y1="157" x2="690" y2="157" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="134" x2="690" y2="134" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="111" x2="690" y2="111" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="88"  x2="690" y2="88"  stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="65"  x2="690" y2="65"  stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="42"  x2="690" y2="42"  stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="19"  x2="690" y2="19"  stroke="#eee" stroke-width="1"/>
+        <text x="42" y="183" font-size="10" fill="#555">0</text>
+        <text x="37" y="160" font-size="10" fill="#555">10</text>
+        <text x="37" y="137" font-size="10" fill="#555">20</text>
+        <text x="37" y="114" font-size="10" fill="#555">30</text>
+        <text x="37" y="91"  font-size="10" fill="#555">40</text>
+        <text x="37" y="68"  font-size="10" fill="#555">50</text>
+        <text x="37" y="45"  font-size="10" fill="#555">60</text>
+        <text x="37" y="22"  font-size="10" fill="#555">70</text>
+        <text x="60"  y="197" font-size="9" fill="#555">2021M01</text>
+        <text x="171" y="197" font-size="9" fill="#555">2022M01</text>
+        <text x="282" y="197" font-size="9" fill="#555">2023M01</text>
+        <text x="393" y="197" font-size="9" fill="#555">2024M01</text>
+        <text x="504" y="197" font-size="9" fill="#555">2025M01</text>
+        <text x="615" y="197" font-size="9" fill="#555">2026M01</text>
+        <line x1="171" y1="178" x2="171" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="282" y1="178" x2="282" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="393" y1="178" x2="393" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="504" y1="178" x2="504" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="615" y1="178" x2="615" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="189" y1="10" x2="189" y2="180" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5,3"/>
+        <text x="192" y="22" font-size="9" fill="#c0392b" font-weight="bold">War Feb 2022</text>
+        <!-- y = 180 - price*2.3 (scale: 0→180, 70→18.9≈19) -->
+        <polyline points="
+            60,157  71,154  82,154  93,152  104,152  115,148
+            126,141  137,133  148,122  159,109  171,103
+            182,97   193,89   204,77   215,63   226,50
+            237,37   248,19   259,27   270,37   281,50
+            292,63   303,80   314,97   325,107  336,117
+            347,127  358,132  369,136  380,139  391,141
+            402,143  413,144  424,145  435,146  446,146
+            457,147  468,148  479,148  490,148  501,149
+            512,150  523,150  534,151  545,151  556,152
+            567,152  578,152  589,153  600,153  611,153
+            622,154  633,154  644,154  655,154  666,154
+            677,155  688,155
+        " fill="none" stroke="#1a5276" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="248" cy="19" r="5" fill="#c0392b"/>
+        <text x="253" y="17" font-size="9" fill="#c0392b" font-weight="bold">~$70 Jul 2022</text>
+        <text x="62" y="210" font-size="9" fill="#888">Source: World Bank Commodity Price Data (Pink Sheet)</text>
+    </svg>
+    <p style="font-size:0.85em;color:#555;margin-top:6px;">Sharp spike to ~$70 in mid-2022, then rapid decline back to ~$10–15</p>
+</div>
+
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Answer – Natural Gas (Rise AND Fall)</button>
+
+<div class="answer-content">
+    <div class="phase-rise">
+        <div class="phase-title">📈 WHY DID PRICES RISE?</div>
+        <div class="phase-text">
+            Russia was Europe's main gas supplier. After the invasion, Russia <strong>cut exports</strong> to Europe.<br>
+            → Supply fell → <strong>S curve shifted LEFT</strong> → price jumped to ~$70.
+        </div>
+        <!-- DIAGRAM 1: Gas Rise. D:(55,20)→(225,155), S1 dashed:(55,155)→(195,20), S2:(35,135)→(145,20) -->
+        <!-- Intersections: D∩S1=(131.8,81.0), D∩S2=(106.1,60.6) -->
+        <div style="text-align:center;">
+        <svg width="240" height="185" viewBox="0 0 240 185">
+            <line x1="35" y1="10" x2="35" y2="165" stroke="#333" stroke-width="2"/>
+            <line x1="35" y1="165" x2="230" y2="165" stroke="#333" stroke-width="2"/>
+            <text x="3" y="92" font-size="9" fill="#333" transform="rotate(-90,8,92)">Price</text>
+            <text x="195" y="178" font-size="9" fill="#333">Qty</text>
+            <!-- Demand -->
+            <line x1="55" y1="20" x2="225" y2="155" stroke="#1a5276" stroke-width="2.5"/>
+            <text x="220" y="148" font-size="11" fill="#1a5276" font-weight="bold">D</text>
+            <!-- S1 dashed -->
+            <line x1="55" y1="155" x2="195" y2="20" stroke="#27ae60" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="196" y="18" font-size="11" fill="#27ae60" font-weight="bold">S1</text>
+            <!-- S2 solid shifted left -->
+            <line x1="35" y1="135" x2="145" y2="20" stroke="#c0392b" stroke-width="2.5"/>
+            <text x="146" y="18" font-size="11" fill="#c0392b" font-weight="bold">S2</text>
+            <!-- shift arrow -->
+            <text x="80" y="68" font-size="18" fill="#c0392b" font-weight="bold">←</text>
+            <!-- Old equilibrium at D∩S1 = (131.8, 81.0) -->
+            <circle cx="131.8" cy="81" r="5" fill="#27ae60"/>
+            <line x1="35" y1="81" x2="131.8" y2="81" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="78" font-size="9" fill="#27ae60">P1 (~$10)</text>
+            <!-- New equilibrium at D∩S2 = (106.1, 60.6) -->
+            <circle cx="106.1" cy="60.6" r="5" fill="#c0392b"/>
+            <line x1="35" y1="60.6" x2="106.1" y2="60.6" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="57" font-size="9" fill="#c0392b">P2↑ (~$70)</text>
+            <text x="28" y="181" font-size="9" fill="#555">S shifts LEFT → Price RISES ↑</text>
+        </svg>
+        </div>
+    </div>
+    <div class="phase-fall" style="margin-top:10px;">
+        <div class="phase-title">📉 WHY DID PRICES FALL?</div>
+        <div class="phase-text">
+            • Europe found new gas sources (Norway, USA, Qatar) → <strong>supply increased</strong> (S shifts RIGHT)<br>
+            • Warm winters + energy saving → <strong>demand fell</strong> (D shifts LEFT)<br>
+            → Both effects pushed price back to ~$10–15.
+        </div>
+        <!-- DIAGRAM 2: Gas Fall. D1 dashed:(75,20)→(235,148), D2:(45,20)→(215,155), S1 dashed:(35,135)→(145,20), S2:(80,155)→(220,20) -->
+        <!-- Intersections: D1∩S1=(114.7,51.7), D2∩S2=(141.0,96.2) -->
+        <div style="text-align:center;">
+        <svg width="240" height="185" viewBox="0 0 240 185">
+            <line x1="35" y1="10" x2="35" y2="165" stroke="#333" stroke-width="2"/>
+            <line x1="35" y1="165" x2="230" y2="165" stroke="#333" stroke-width="2"/>
+            <text x="3" y="92" font-size="9" fill="#333" transform="rotate(-90,8,92)">Price</text>
+            <text x="195" y="178" font-size="9" fill="#333">Qty</text>
+            <!-- D1 dashed -->
+            <line x1="75" y1="20" x2="235" y2="148" stroke="#1a5276" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="228" y="142" font-size="10" fill="#1a5276" font-weight="bold">D1</text>
+            <!-- D2 solid -->
+            <line x1="45" y1="20" x2="215" y2="155" stroke="#1565c0" stroke-width="2.5"/>
+            <text x="208" y="150" font-size="10" fill="#1565c0" font-weight="bold">D2</text>
+            <!-- S1 dashed -->
+            <line x1="35" y1="135" x2="145" y2="20" stroke="#e67e22" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="146" y="18" font-size="10" fill="#e67e22" font-weight="bold">S1</text>
+            <!-- S2 solid -->
+            <line x1="80" y1="155" x2="220" y2="20" stroke="#27ae60" stroke-width="2.5"/>
+            <text x="215" y="18" font-size="10" fill="#27ae60" font-weight="bold">S2</text>
+            <!-- arrows -->
+            <text x="143" y="55" font-size="15" fill="#27ae60" font-weight="bold">→</text>
+            <text x="100" y="110" font-size="15" fill="#1565c0" font-weight="bold">←</text>
+            <!-- Old high eq D1∩S1=(114.7,51.7) -->
+            <circle cx="114.7" cy="51.7" r="5" fill="#e67e22"/>
+            <line x1="35" y1="51.7" x2="114.7" y2="51.7" stroke="#e67e22" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="48" font-size="9" fill="#e67e22">P1↑ (~$70)</text>
+            <!-- New low eq D2∩S2=(141.0,96.2) -->
+            <circle cx="141" cy="96.2" r="5" fill="#27ae60"/>
+            <line x1="35" y1="96.2" x2="141" y2="96.2" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="93" font-size="9" fill="#27ae60">P2↓ (~$10)</text>
+            <text x="15" y="181" font-size="9" fill="#555">S rises + D falls → Price FALLS ↓</text>
+        </svg>
+        </div>
+    </div>
+</div>
+
+<!-- ===== RAPESEED OIL ===== -->
+
+<div class="question-box" style="margin-top:24px;">
+    <span class="q-label">Rapeseed Oil ($/mt)</span><br>
+    Price rose from ~$1,000 to ~$2,200 in mid-2022, then fell back to ~$1,000–1,200. Explain the rise AND the fall.
+</div>
+
+<div class="diagram-box">
+    <h3 style="color:#8B4513; margin-bottom:10px;">📊 Rapeseed Oil ($/mt) – 2021 to 2026</h3>
+    <svg width="100%" height="220" viewBox="0 0 700 220" preserveAspectRatio="xMidYMid meet">
+        <line x1="60" y1="10" x2="60" y2="180" stroke="#333" stroke-width="2"/>
+        <line x1="60" y1="180" x2="690" y2="180" stroke="#333" stroke-width="2"/>
+        <line x1="60" y1="146" x2="690" y2="146" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="112" x2="690" y2="112" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="78"  x2="690" y2="78"  stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="44"  x2="690" y2="44"  stroke="#eee" stroke-width="1"/>
+        <text x="35" y="183" font-size="10" fill="#555">0</text>
+        <text x="25" y="149" font-size="10" fill="#555">500</text>
+        <text x="20" y="115" font-size="10" fill="#555">1000</text>
+        <text x="20" y="81"  font-size="10" fill="#555">1500</text>
+        <text x="20" y="47"  font-size="10" fill="#555">2000</text>
+        <text x="20" y="16"  font-size="10" fill="#555">2500</text>
+        <text x="60"  y="197" font-size="9" fill="#555">2021M01</text>
+        <text x="171" y="197" font-size="9" fill="#555">2022M01</text>
+        <text x="282" y="197" font-size="9" fill="#555">2023M01</text>
+        <text x="393" y="197" font-size="9" fill="#555">2024M01</text>
+        <text x="504" y="197" font-size="9" fill="#555">2025M01</text>
+        <text x="615" y="197" font-size="9" fill="#555">2026M01</text>
+        <line x1="171" y1="178" x2="171" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="282" y1="178" x2="282" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="393" y1="178" x2="393" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="504" y1="178" x2="504" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="615" y1="178" x2="615" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="189" y1="10" x2="189" y2="180" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5,3"/>
+        <text x="192" y="22" font-size="9" fill="#c0392b" font-weight="bold">War Feb 2022</text>
+        <!-- y = 180 - price*0.068 -->
+        <polyline points="
+            60,112  71,109  82,105  93,102  104,102  115,98
+            126,95  137,88  148,81  159,74  171,67
+            182,60  193,53  204,42  215,31  226,23
+            237,28  248,36  259,51  270,62  281,68
+            292,78  303,90  314,100 325,109 336,112
+            347,112 358,113 369,113 380,113 391,114
+            402,114 413,114 424,114 435,115 446,115
+            457,115 468,115 479,116 490,116 501,116
+            512,116 523,116 534,116 545,116 556,116
+            567,116 578,116 589,116 600,116 611,116
+            622,116 633,115 644,115 655,115 666,115
+            677,115 688,115
+        " fill="none" stroke="#27ae60" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="226" cy="23" r="5" fill="#c0392b"/>
+        <text x="231" y="21" font-size="9" fill="#c0392b" font-weight="bold">~$2,200 Apr 2022</text>
+        <text x="62" y="210" font-size="9" fill="#888">Source: World Bank Commodity Price Data (Pink Sheet)</text>
+    </svg>
+    <p style="font-size:0.85em;color:#555;margin-top:6px;">Prices already rising before the war, peaked ~$2,200 in 2022, then fell to ~$1,000–1,200</p>
+</div>
+
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Answer – Rapeseed Oil (Rise AND Fall)</button>
+
+<div class="answer-content">
+    <div class="phase-rise">
+        <div class="phase-title">📈 WHY DID PRICES RISE?</div>
+        <div class="phase-text">
+            Rapeseed is <strong>NOT from Ukraine</strong> – so its own supply didn't fall.<br>
+            Instead, <strong>sunflower oil</strong> (a substitute) became scarce and expensive due to the war.<br>
+            → Consumers switched to rapeseed oil → <strong>D curve shifted RIGHT</strong> → price rose.
+        </div>
+        <!-- DIAGRAM 3: Rapeseed Rise. S:(55,155)→(200,20), D1 dashed:(45,20)→(215,150), D2:(80,20)→(248,148) -->
+        <!-- Intersections: S∩D1=(130.1,85.1), S∩D2=(146.0,70.3) -->
+        <div style="text-align:center;">
+        <svg width="240" height="185" viewBox="0 0 240 185">
+            <line x1="35" y1="10" x2="35" y2="165" stroke="#333" stroke-width="2"/>
+            <line x1="35" y1="165" x2="230" y2="165" stroke="#333" stroke-width="2"/>
+            <text x="3" y="92" font-size="9" fill="#333" transform="rotate(-90,8,92)">Price</text>
+            <text x="195" y="178" font-size="9" fill="#333">Qty</text>
+            <!-- Supply unchanged -->
+            <line x1="55" y1="155" x2="200" y2="20" stroke="#27ae60" stroke-width="2.5"/>
+            <text x="195" y="18" font-size="11" fill="#27ae60" font-weight="bold">S</text>
+            <!-- D1 dashed -->
+            <line x1="45" y1="20" x2="215" y2="150" stroke="#1a5276" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="208" y="148" font-size="10" fill="#1a5276" font-weight="bold">D1</text>
+            <!-- D2 solid shifted right -->
+            <line x1="80" y1="20" x2="228" y2="136" stroke="#c0392b" stroke-width="2.5"/>
+            <text x="220" y="132" font-size="10" fill="#c0392b" font-weight="bold">D2</text>
+            <!-- shift arrow -->
+            <text x="155" y="88" font-size="16" fill="#c0392b" font-weight="bold">→</text>
+            <!-- Old eq S∩D1=(130.1,85.1) -->
+            <circle cx="130.1" cy="85.1" r="5" fill="#1a5276"/>
+            <line x1="35" y1="85.1" x2="130.1" y2="85.1" stroke="#1a5276" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="82" font-size="9" fill="#1a5276">P1 (~$1000)</text>
+            <!-- New eq S∩D2=(146.0,70.3) -->
+            <circle cx="146" cy="70.3" r="5" fill="#c0392b"/>
+            <line x1="35" y1="70.3" x2="146" y2="70.3" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="67" font-size="9" fill="#c0392b">P2↑ (~$2200)</text>
+            <text x="15" y="181" font-size="9" fill="#555">Sunflower costly → D shifts RIGHT → Price RISES ↑</text>
+        </svg>
+        </div>
+    </div>
+    <div class="phase-fall" style="margin-top:10px;">
+        <div class="phase-title">📉 WHY DID PRICES FALL?</div>
+        <div class="phase-text">
+            • Sunflower oil recovered → consumers switched back → <strong>demand for rapeseed fell</strong> (D shifts LEFT)<br>
+            • High prices encouraged more farmers to grow rapeseed → <strong>supply increased</strong> (S shifts RIGHT)<br>
+            → Both effects pushed price back down to ~$1,000–1,200.
+        </div>
+        <!-- DIAGRAM 4: Rapeseed Fall. S1 dashed:(55,155)→(175,20), S2:(90,155)→(220,20), D1 dashed:(85,20)→(248,150), D2:(45,20)→(215,155) -->
+        <!-- Intersections: S1∩D1=(137.7,62.0), S2∩D2=(144.2,98.8) -->
+        <div style="text-align:center;">
+        <svg width="240" height="185" viewBox="0 0 240 185">
+            <line x1="35" y1="10" x2="35" y2="165" stroke="#333" stroke-width="2"/>
+            <line x1="35" y1="165" x2="230" y2="165" stroke="#333" stroke-width="2"/>
+            <text x="3" y="92" font-size="9" fill="#333" transform="rotate(-90,8,92)">Price</text>
+            <text x="195" y="178" font-size="9" fill="#333">Qty</text>
+            <!-- S1 dashed -->
+            <line x1="55" y1="155" x2="175" y2="20" stroke="#e67e22" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="170" y="18" font-size="10" fill="#e67e22" font-weight="bold">S1</text>
+            <!-- S2 solid shifted right -->
+            <line x1="90" y1="155" x2="220" y2="20" stroke="#27ae60" stroke-width="2.5"/>
+            <text x="214" y="18" font-size="10" fill="#27ae60" font-weight="bold">S2</text>
+            <!-- D1 dashed -->
+            <line x1="85" y1="20" x2="228" y2="138" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="220" y="134" font-size="10" fill="#c0392b" font-weight="bold">D1</text>
+            <!-- D2 solid shifted left -->
+            <line x1="45" y1="20" x2="215" y2="155" stroke="#1565c0" stroke-width="2.5"/>
+            <text x="208" y="153" font-size="10" fill="#1565c0" font-weight="bold">D2</text>
+            <!-- arrows -->
+            <text x="155" y="48" font-size="15" fill="#27ae60" font-weight="bold">→</text>
+            <text x="90" y="108" font-size="15" fill="#1565c0" font-weight="bold">←</text>
+            <!-- Old high eq S1∩D1=(137.7,62.0) -->
+            <circle cx="137.7" cy="62" r="5" fill="#c0392b"/>
+            <line x1="35" y1="62" x2="137.7" y2="62" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="59" font-size="9" fill="#c0392b">P1↑ (~$2200)</text>
+            <!-- New low eq S2∩D2=(144.2,98.8) -->
+            <circle cx="144.2" cy="98.8" r="5" fill="#27ae60"/>
+            <line x1="35" y1="98.8" x2="144.2" y2="98.8" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="96" font-size="9" fill="#27ae60">P2↓ (~$1000)</text>
+            <text x="10" y="181" font-size="9" fill="#555">S rises + D falls → Price FALLS ↓</text>
+        </svg>
+        </div>
+    </div>
+</div>
+
+<!-- ===== SUNFLOWER OIL ===== -->
+
+<div class="question-box" style="margin-top:24px;">
+    <span class="q-label">Sunflower Oil ($/mt)</span><br>
+    Price rose from ~$1,400 to a peak of ~$2,400 in mid-2022, then fell to ~$900, and has since recovered to ~$1,400. Explain the rise AND the fall.
+</div>
+
+<div class="diagram-box">
+    <h3 style="color:#8B4513; margin-bottom:10px;">📊 Sunflower Oil ($/mt) – 2021 to 2026</h3>
+    <svg width="100%" height="220" viewBox="0 0 700 220" preserveAspectRatio="xMidYMid meet">
+        <line x1="60" y1="10" x2="60" y2="180" stroke="#333" stroke-width="2"/>
+        <line x1="60" y1="180" x2="690" y2="180" stroke="#333" stroke-width="2"/>
+        <line x1="60" y1="146" x2="690" y2="146" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="112" x2="690" y2="112" stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="78"  x2="690" y2="78"  stroke="#eee" stroke-width="1"/>
+        <line x1="60" y1="44"  x2="690" y2="44"  stroke="#eee" stroke-width="1"/>
+        <text x="35" y="183" font-size="10" fill="#555">0</text>
+        <text x="25" y="149" font-size="10" fill="#555">500</text>
+        <text x="20" y="115" font-size="10" fill="#555">1000</text>
+        <text x="20" y="81"  font-size="10" fill="#555">1500</text>
+        <text x="20" y="47"  font-size="10" fill="#555">2000</text>
+        <text x="20" y="16"  font-size="10" fill="#555">2500</text>
+        <text x="60"  y="197" font-size="9" fill="#555">2021M01</text>
+        <text x="171" y="197" font-size="9" fill="#555">2022M01</text>
+        <text x="282" y="197" font-size="9" fill="#555">2023M01</text>
+        <text x="393" y="197" font-size="9" fill="#555">2024M01</text>
+        <text x="504" y="197" font-size="9" fill="#555">2025M01</text>
+        <text x="615" y="197" font-size="9" fill="#555">2026M01</text>
+        <line x1="171" y1="178" x2="171" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="282" y1="178" x2="282" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="393" y1="178" x2="393" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="504" y1="178" x2="504" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="615" y1="178" x2="615" y2="185" stroke="#999" stroke-width="1"/>
+        <line x1="189" y1="10" x2="189" y2="180" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5,3"/>
+        <text x="192" y="22" font-size="9" fill="#c0392b" font-weight="bold">War Feb 2022</text>
+        <!-- y = 180 - price*0.068 -->
+        <polyline points="
+            60,85   71,82   82,85   93,88   104,88  115,85
+            126,78  137,74  148,70  159,67  171,63
+            182,57  193,50  204,40  215,27  226,17
+            237,21  248,30  259,43  270,57  281,70
+            292,83  303,97  314,109 325,116 336,121
+            347,125 358,127 369,128 380,129 391,130
+            402,130 413,130 424,131 435,131 446,131
+            457,131 468,131 479,130 490,129 501,128
+            512,127 523,126 534,125 545,124 556,123
+            567,122 578,121 589,120 600,119 611,118
+            622,117 633,116 644,115 655,115 666,114
+            677,113 688,113
+        " fill="none" stroke="#e67e22" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="226" cy="17" r="5" fill="#c0392b"/>
+        <text x="231" y="15" font-size="9" fill="#c0392b" font-weight="bold">~$2,400 Jun 2022</text>
+        <text x="62" y="210" font-size="9" fill="#888">Source: World Bank Commodity Price Data (Pink Sheet)</text>
+    </svg>
+    <p style="font-size:0.85em;color:#555;margin-top:6px;">Biggest spike – Ukraine produces ~50% of world sunflower oil. Sharp fall after Black Sea grain deal (Jul 2022).</p>
+</div>
+
+<button class="answer-toggle" onclick="toggleAnswer(this)">✅ Show Answer – Sunflower Oil (Rise AND Fall)</button>
+
+<div class="answer-content">
+    <div class="phase-rise">
+        <div class="phase-title">📈 WHY DID PRICES RISE?</div>
+        <div class="phase-text">
+            Ukraine produces ~50% of global sunflower oil. The war disrupted farming and <strong>blocked Black Sea exports</strong>.<br>
+            → Supply fell sharply → <strong>S curve shifted LEFT</strong> → price surged to ~$2,400.
+        </div>
+        <!-- DIAGRAM 5: Sunflower Rise. D:(55,20)→(225,155), S1 dashed:(55,155)→(195,20), S2:(35,130)→(140,20) -->
+        <!-- Intersections: D∩S1=(131.8,81.0), D∩S2=(103.3,58.4) -->
+        <div style="text-align:center;">
+        <svg width="240" height="185" viewBox="0 0 240 185">
+            <line x1="35" y1="10" x2="35" y2="165" stroke="#333" stroke-width="2"/>
+            <line x1="35" y1="165" x2="230" y2="165" stroke="#333" stroke-width="2"/>
+            <text x="3" y="92" font-size="9" fill="#333" transform="rotate(-90,8,92)">Price</text>
+            <text x="195" y="178" font-size="9" fill="#333">Qty</text>
+            <!-- Demand unchanged -->
+            <line x1="55" y1="20" x2="225" y2="155" stroke="#1a5276" stroke-width="2.5"/>
+            <text x="220" y="150" font-size="11" fill="#1a5276" font-weight="bold">D</text>
+            <!-- S1 dashed -->
+            <line x1="55" y1="155" x2="195" y2="20" stroke="#27ae60" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="196" y="18" font-size="11" fill="#27ae60" font-weight="bold">S1</text>
+            <!-- S2 solid shifted left -->
+            <line x1="35" y1="130" x2="140" y2="20" stroke="#c0392b" stroke-width="2.5"/>
+            <text x="141" y="18" font-size="11" fill="#c0392b" font-weight="bold">S2</text>
+            <!-- shift arrow -->
+            <text x="73" y="65" font-size="18" fill="#c0392b" font-weight="bold">←</text>
+            <!-- Old eq D∩S1=(131.8,81.0) -->
+            <circle cx="131.8" cy="81" r="5" fill="#27ae60"/>
+            <line x1="35" y1="81" x2="131.8" y2="81" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="78" font-size="9" fill="#27ae60">P1 (~$1400)</text>
+            <!-- New eq D∩S2=(103.3,58.4) -->
+            <circle cx="103.3" cy="58.4" r="5" fill="#c0392b"/>
+            <line x1="35" y1="58.4" x2="103.3" y2="58.4" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="55" font-size="9" fill="#c0392b">P2↑ (~$2400)</text>
+            <text x="10" y="181" font-size="9" fill="#555">War → 50% supply lost → S shifts LEFT → P RISES ↑</text>
+        </svg>
+        </div>
+    </div>
+    <div class="phase-fall" style="margin-top:10px;">
+        <div class="phase-title">📉 WHY DID PRICES FALL?</div>
+        <div class="phase-text">
+            • July 2022: <strong>Black Sea Grain Initiative</strong> reopened Ukraine's ports → exports resumed → <strong>supply increased</strong> (S shifts RIGHT)<br>
+            • Importers found alternative suppliers (Russia, Argentina, Turkey) → even more supply<br>
+            → Price fell sharply to ~$900, then gradually recovered to ~$1,400.
+        </div>
+        <!-- DIAGRAM 6: Sunflower Fall. D:(55,20)→(225,155), S1 dashed:(35,130)→(140,20), S2:(65,155)→(215,20) -->
+        <!-- Intersections: D∩S1=(103.3,58.4), D∩S2=(140.0,87.5) -->
+        <div style="text-align:center;">
+        <svg width="240" height="185" viewBox="0 0 240 185">
+            <line x1="35" y1="10" x2="35" y2="165" stroke="#333" stroke-width="2"/>
+            <line x1="35" y1="165" x2="230" y2="165" stroke="#333" stroke-width="2"/>
+            <text x="3" y="92" font-size="9" fill="#333" transform="rotate(-90,8,92)">Price</text>
+            <text x="195" y="178" font-size="9" fill="#333">Qty</text>
+            <!-- Demand unchanged -->
+            <line x1="55" y1="20" x2="225" y2="155" stroke="#1a5276" stroke-width="2.5"/>
+            <text x="220" y="150" font-size="11" fill="#1a5276" font-weight="bold">D</text>
+            <!-- S1 dashed tight supply -->
+            <line x1="35" y1="130" x2="140" y2="20" stroke="#c0392b" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="141" y="18" font-size="11" fill="#c0392b" font-weight="bold">S1</text>
+            <!-- S2 solid supply recovers -->
+            <line x1="65" y1="155" x2="215" y2="20" stroke="#27ae60" stroke-width="2.5"/>
+            <text x="210" y="18" font-size="11" fill="#27ae60" font-weight="bold">S2</text>
+            <!-- shift arrow -->
+            <text x="130" y="55" font-size="16" fill="#27ae60" font-weight="bold">→</text>
+            <!-- Old high eq D∩S1=(103.3,58.4) -->
+            <circle cx="103.3" cy="58.4" r="5" fill="#c0392b"/>
+            <line x1="35" y1="58.4" x2="103.3" y2="58.4" stroke="#c0392b" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="55" font-size="9" fill="#c0392b">P1↑ (~$2400)</text>
+            <!-- New lower eq D∩S2=(140.0,87.5) -->
+            <circle cx="140" cy="87.5" r="5" fill="#27ae60"/>
+            <line x1="35" y1="87.5" x2="140" y2="87.5" stroke="#27ae60" stroke-width="1" stroke-dasharray="3,2"/>
+            <text x="37" y="84" font-size="9" fill="#27ae60">P2↓ (~$900)</text>
+            <text x="10" y="181" font-size="9" fill="#555">Black Sea deal → S recovers → Price FALLS ↓</text>
+        </svg>
+        </div>
+    </div>
+</div>
+</div><!-- end s3 -->
+
+<!-- SLIDE 4 -->
+
+<div id="s4" class="slide">
+<h1>📋 Summary – Key Rules to Remember</h1>
+<div class="simple-box">
+    <strong>🔑 The Most Important Rule of All:</strong><br>
+    Always ask yourself first: <span class="highlight">Does this change affect BUYERS or SELLERS?</span><br>
+    Buyers → affects DEMAND | Sellers → affects SUPPLY
+</div>
+<h3>📉 Demand – When Does the Curve SHIFT?</h3>
+<div class="steps-box">
+    <h3>These things SHIFT the demand curve:</h3>
+    <div class="step">💰 <strong>Income changes</strong> – more income = more demand for normal goods (right shift)</div>
+    <div class="step">👅 <strong>Tastes/Preferences</strong> – more popular = demand shifts right</div>
+    <div class="step">🔄 <strong>Price of substitutes</strong> – substitute gets expensive = demand shifts right</div>
+    <div class="step">🔗 <strong>Price of complements</strong> – complement gets expensive = demand shifts left</div>
+    <div class="step">📢 <strong>Advertising</strong> – successful campaign = demand shifts right</div>
+</div>
+<div class="warning-box">
+    <strong>⚠️ This does NOT shift the demand curve:</strong><br>
+    A change in the PRICE of the good itself → this is a MOVEMENT along the curve, not a shift!
+</div>
+<h3>📈 Supply – When Does the Curve SHIFT?</h3>
+<div class="steps-box">
+    <h3>These things SHIFT the supply curve:</h3>
+    <div class="step">💸 <strong>Production costs rise</strong> (e.g. taxes, wages, raw materials) → supply shifts LEFT</div>
+    <div class="step">🌦️ <strong>Bad weather</strong> (for farming) → supply shifts LEFT</div>
+    <div class="step">⚙️ <strong>Better technology</strong> → supply shifts RIGHT</div>
+    <div class="step">🔄 <strong>Price of related goods in production</strong> → farmers switch to more profitable crop</div>
+    <div class="step">📢 <strong>Advertising</strong> → affects DEMAND not supply – supply stays the same!</div>
+</div>
+<div class="warning-box">
+    <strong>⚠️ This does NOT shift the supply curve:</strong><br>
+    A change in the PRICE of the good itself → this is a MOVEMENT along the curve, not a shift!
+</div>
+<h3>↔️ Left vs Right – Quick Reference</h3>
+<div class="diagram-box">
+    <table>
+        <tr>
+            <th>Situation</th><th>Direction</th><th>Effect on Price</th>
+        </tr>
+        <tr><td>Demand increases</td><td>➡️ Right</td><td>Price rises ↑</td></tr>
+        <tr><td>Demand decreases</td><td>⬅️ Left</td><td>Price falls ↓</td></tr>
+        <tr><td>Supply increases</td><td>➡️ Right</td><td>Price falls ↓</td></tr>
+        <tr><td>Supply decreases</td><td>⬅️ Left</td><td>Price rises ↑</td></tr>
+    </table>
+</div>
+<div class="steps-box">
+    <h3>🎯 Quick Checklist for Every Question:</h3>
+    <div class="step"><span class="step-number">1</span> What is changing in the question?</div>
+    <div class="step"><span class="step-number">2</span> Does it affect BUYERS (demand) or SELLERS (supply)?</div>
+    <div class="step"><span class="step-number">3</span> Is it a price change (movement) or something else (shift)?</div>
+    <div class="step"><span class="step-number">4</span> If shift – does it go LEFT (decrease) or RIGHT (increase)?</div>
+    <div class="step"><span class="step-number">5</span> Which point on the diagram does this take us to?</div>
+</div>
+</div>
+
+<!-- NAVIGATION -->
+
+<div class="navigation">
+    <button class="nav-btn" id="prevBtn" onclick="go(-1)" disabled>&#8592; Previous</button>
+    <span class="progress">Slide <span id="num">1</span> of 4</span>
+    <button class="nav-btn" id="nextBtn" onclick="go(1)">Next &#8594;</button>
+</div>
+</div>
+
+<script>
+var cur = 1;
+var ids = ['s1','s2','s3','s4'];
+function go(d) {
+    document.getElementById(ids[cur-1]).classList.remove('active');
+    cur += d;
+    document.getElementById(ids[cur-1]).classList.add('active');
+    document.getElementById('num').textContent = cur;
+    document.getElementById('prevBtn').disabled = (cur===1);
+    document.getElementById('nextBtn').disabled = (cur===4);
+    window.scrollTo(0,0);
+}
+function toggleAnswer(btn) {
+    var c = btn.nextElementSibling;
+    if (c.classList.contains('open')) {
+        c.classList.remove('open');
+        btn.textContent = btn.getAttribute('data-orig');
+    } else {
+        c.classList.add('open');
+        btn.textContent = 'Hide Answer';
+    }
+}
+window.onload = function() {
+    document.querySelectorAll('.answer-toggle').forEach(function(b) {
+        b.setAttribute('data-orig', b.textContent.trim());
+    });
+};
+</script>
+
+</body>
+</html>
